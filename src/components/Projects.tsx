@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { fadeUp, stagger, viewport } from "../lib/motion";
 import SectionHead from "./SectionHead";
-import { PROJECTS, GITHUB, GITHUB_DISPLAY} from "../data/portofolio";
+import { PROJECTS, GITHUB,} from "../data/portofolio";
 import type { Project } from "../data/portofolio";
 
 const SIZE: Record<NonNullable<Project["size"]>, string> = {
