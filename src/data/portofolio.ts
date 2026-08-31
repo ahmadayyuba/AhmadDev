@@ -86,7 +86,7 @@ export const PROJECTS: Project[] = [
     desc: "A movie catalog powered by a public REST API — search, categories, and detail pages with clean loading states.",
     tech: ["React", "Tailwind CSS", "JavaScript", "REST API"],
     year: "2026 / API Integration",
-    img: "../assets/movie.png",
+    img: "/project/movie.png",
     size: "a",
     link: "https://movieexplorer-app.vercel.app/",
     cta: "View Project",

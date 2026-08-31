@@ -85,7 +85,7 @@ export default function About() {
             <motion.figure variants={fadeUp} className="border-2 border-ink bg-paper shadow-brutal">
               <div className="overflow-hidden border-b-2 border-ink">
                 <img
-                  src="/public/project/test.jpg"
+                  src="/project/test.jpg"
                   alt="Ahmad's workspace"
                   loading="lazy"
                   className="w-full transition-transform duration-[6000ms] ease-out hover:scale-[1.07] dark:brightness-90 object-cover"
